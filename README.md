@@ -7,7 +7,7 @@ Features:
 - Raytracing collision detection with moving + rotating objects
 - Bounding box collision detection
 
-Controls:
+Controls:<br>
 F - use flipper <br>
 T - spawn ball at the right <br>
 G - spawn ball at the dropper <br>
