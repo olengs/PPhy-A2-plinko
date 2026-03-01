@@ -8,10 +8,10 @@ Features:
 - Bounding box collision detection
 
 Controls:
-F - use flipper
-T - spawn ball at the right
-G - spawn ball at the dropper
-Enter - start the game from start menu
+F - use flipper <br>
+T - spawn ball at the right <br>
+G - spawn ball at the dropper <br>
+Enter - start the game from start menu <br>
 
 Gameplay:
 ![](media/vid.mp4)
