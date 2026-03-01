@@ -14,7 +14,7 @@ G - spawn ball at the dropper
 Enter - start the game from start menu
 
 Gameplay:
-<video src="media/vid.mp4">
+![](media/vid.mp4)
 ![](media/ss1.jpg)
 ![](media/ss2.jpg)
 ![](media/ss3.jpg)
